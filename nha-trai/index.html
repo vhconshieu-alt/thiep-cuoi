@@ -338,7 +338,7 @@ if(guest){$('gn').textContent=guest;$('rn').value=guest}
 document.body.classList.add('lock');
 $('op').onclick=()=>{ov.classList.add('hide');document.body.classList.remove('lock');play();petals();setTimeout(()=>ov.remove(),1000)};
 
-const API=''; // dán link Web app của Google Apps Script vào đây
+const API='https://script.google.com/macros/s/AKfycbzSXg0DzrD1YhLaNXMXOSY6gGXPm1d-utNRE2nYk9A0fkur59tHC3JFOW4siq-Dc52G/exec';
 const wl=$('wl'),rk=$('rk'),rs=$('rs'),rb=$('rb'),ra=$('ra'),rc=$('rc');
 const card=w=>{const d=document.createElement('div');d.className='w';const b=document.createElement('b');b.textContent=w.name;const sm=document.createElement('small');sm.textContent=w.attend==='yes'?`Sẽ tham dự (${w.count} người)`:'Gửi lời chúc';d.append(b,sm);if(w.msg){const p=document.createElement('p');p.textContent='“'+w.msg+'”';d.append(p)}return d};
 const show=a=>{wl.replaceChildren(...a.map(card));rk.textContent=a.length?a.length+' lời chúc':'Hãy là người đầu tiên gửi lời chúc'};
